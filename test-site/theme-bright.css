@@ -1,0 +1,92 @@
+/* Original Hanvit-inspired palette. Layout and responsive sizing stay in style.css. */
+.theme-bright {
+  --ink: #242831;
+  --brown: #b84b60;
+  --brown-light: #a63e53;
+  --gold: #b84b60;
+  --rose: #b84b60;
+  --paper: #fffaf8;
+  --line: #eadfe1;
+  --muted: #60646d;
+  color: var(--ink);
+  background: #fff;
+}
+.theme-bright .gold { background: var(--rose); color: #fff; }
+.theme-bright .gold:hover { background: #9e3b50; }
+.theme-bright .brown { background: #fff; color: var(--rose); box-shadow: inset 0 0 0 1px #c76b7e; }
+.theme-bright .brown:hover { background: #fff0f3; }
+.theme-bright .site-header,
+.theme-bright .site-header.is-scrolled { background: #fffffff5; color: var(--ink); border-bottom: 1px solid #eee5e6; }
+.theme-bright .header-phone { color: var(--muted); }
+.theme-bright .header-phone strong { color: var(--rose); }
+.theme-bright .brand small { color: #72747c; }
+.theme-bright .preview-badge { color: #8d5661; border-color: #e7ccd2; background: #fff8fa; }
+.theme-bright .desktop-nav a:hover,
+.theme-bright .desktop-nav a[aria-current] { color: var(--rose); }
+.theme-bright .dropdown { background: #fff; border-top-color: var(--rose); box-shadow: 0 10px 24px #42253212; }
+.theme-bright .hero { color: var(--ink); background: #fffaf8; }
+.theme-bright .hero-shade {
+  background: linear-gradient(90deg, #fffcf8fa 0%, #fffcf8eb 30%, #fffcf893 53%, #fffcf80a 83%),
+    linear-gradient(0deg, #fffcf8f2, transparent 24%);
+}
+.theme-bright .hero-copy .eyebrow { color: var(--rose); }
+.theme-bright .hero h1 { text-shadow: none; }
+.theme-bright .hero-accent { color: var(--rose); }
+.theme-bright .hero-description { color: #4c515c; }
+.theme-bright .hero-note,
+.theme-bright .scroll-label { color: #565962; }
+.theme-bright .scroll-label { border-bottom-color: #b99ca4; }
+.theme-bright .slide-controls { color: #5c3b45; }
+.theme-bright .slide-controls button { color: #743d4a; }
+.theme-bright .doctors { background: #fff; }
+.theme-bright .doctors::before { background: linear-gradient(180deg, #fff, #fffaf8); }
+.theme-bright .doctor-panel { background: #fff9f8f7; color: var(--ink); box-shadow: inset 0 0 0 1px #ecdadd; }
+.theme-bright .doctor-panel .eyebrow { color: var(--rose); }
+.theme-bright .doctor-panel h3 { color: var(--ink); }
+.theme-bright .doctor-panel h3 span { color: #8e5864; }
+.theme-bright .doctor-quote { color: #a43e54; }
+.theme-bright .credentials { color: #555b65; }
+.theme-bright .care { background: #fff2f4; }
+.theme-bright .care .light h2 { color: var(--ink); }
+.theme-bright .care .light > p { color: var(--muted); }
+.theme-bright .care .light .eyebrow { color: var(--rose); }
+.theme-bright .care-card,
+.theme-bright .care-card.pale { color: var(--ink); box-shadow: inset 0 0 0 1px #ecd9de; }
+.theme-bright .care-card::after,
+.theme-bright .care-card.pale::after { background: linear-gradient(110deg, #fffffffa 0%, #ffffffed 48%, #ffffffbd 100%); }
+.theme-bright .care-card .eyebrow,
+.theme-bright .care-card.pale .eyebrow { color: var(--rose); }
+.theme-bright .care-card h3 { color: var(--ink); }
+.theme-bright .care-card .fine-rule { background: #c45e74; opacity: .65; }
+.theme-bright .care-card.solid { background: linear-gradient(135deg, #fff, #fbe3e9); }
+.theme-bright .space-viewer > button { background: #fffffff0; color: var(--rose); }
+.theme-bright .space-viewer figcaption { background: linear-gradient(transparent, #242831b3); }
+.theme-bright .space-thumbs button[aria-pressed=true] { border-color: var(--rose); }
+.theme-bright .visit-info { background: #fffaf8; }
+.theme-bright .info-list { border-top-color: #cf8192; }
+.theme-bright .info-list .info-type { color: #8c6370; }
+.theme-bright .site-footer { background: #fff5f6; color: #5f5760; border-top: 1px solid #eddce1; }
+.theme-bright .footer-brand,
+.theme-bright .site-footer h2 { color: var(--ink); }
+.theme-bright .footer-phone { color: var(--rose); }
+.theme-bright .hours dd { color: #363a45; }
+.theme-bright .footer-note,
+.theme-bright .footer-bottom { color: #786c74; }
+.theme-bright .footer-bottom { border-top-color: #ead5dc; }
+.theme-bright .footer-links a:hover { color: var(--rose); }
+.theme-bright .back-top { color: var(--rose); background: #ffffffed; border-color: #d7a3af; }
+.theme-bright dialog::backdrop { background: #27233166; }
+.theme-bright .mobile-menu { background: #fff; }
+.theme-bright .menu-heading strong { color: var(--rose); }
+.theme-bright .mobile-menu details > a { color: #66606b; }
+@media(max-width:800px) {
+  .theme-bright .menu-trigger span { background: var(--rose); }
+  .theme-bright .header-phone::after { color: var(--rose); }
+  .theme-bright .hero-shade {
+    background: linear-gradient(90deg, #fffaf8f5, #fffaf8df 58%, #fffaf8a3),
+      linear-gradient(0deg, #fffaf8, transparent 25%);
+  }
+}
+@media(max-width:520px) {
+  .theme-bright .hero-bottom button { border-color: #c88b9a; background: #ffffffb8; }
+}
