@@ -38,19 +38,6 @@
       else { document.body.classList.remove('dialog-open'); dialog.close(); }
     }
   }));
-  const slides = [...document.querySelectorAll('.hero-slide')];
-  let slideIndex = 0;
-  function selectHero(index) {
-    slideIndex = (index + slides.length) % slides.length;
-    slides.forEach((slide, i) => {
-      slide.hidden = i !== slideIndex;
-      slide.classList.toggle('is-active', i === slideIndex);
-    });
-    document.querySelector('#hero-count').textContent = `${slideIndex + 1} / ${slides.length}`;
-  }
-  document.querySelectorAll('[data-hero]').forEach(button => button.addEventListener('click', () => {
-    selectHero(slideIndex + (button.dataset.hero === 'next' ? 1 : -1));
-  }));
   const gallery = [
     { file: 'examination.jpg', caption: '검사실' },
     { file: 'reception.jpg', caption: '병원 내부' },

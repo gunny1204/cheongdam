@@ -52,7 +52,7 @@
   document.querySelectorAll('.hero-copy > *').forEach((element, index) => {
     reveal(element, 'up', 100 + index * 130);
   });
-  const heroImage = document.querySelector('.hero-slide.is-active img');
+  const heroImage = document.querySelector('.intro-background img');
   animate(heroImage, [{ transform: 'scale(1.035)' }, { transform: 'scale(1)' }], { duration: 1800 });
 
   const observer = new IntersectionObserver(entries => {

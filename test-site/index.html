@@ -9,8 +9,9 @@
   <link rel="icon" href="assets/logo.png">
   <link rel="stylesheet" href="style.css?v=20261201-compact-2">
   <link rel="stylesheet" href="theme-bright.css?v=20261201-rose-1">
-  <script src="app.js" defer></script>
+  <script src="app.js?v=20261202-intro" defer></script>
   <script src="motion.js?v=20261201-entrance-1" defer></script>
+<link rel="stylesheet" href="intro.css?v=20261202-2">
 </head>
 <body class="theme-bright">
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -24,24 +25,20 @@
     <nav class="desktop-nav wrap" aria-label="주 메뉴">
       <a href="#home" aria-current="page">홈</a>
       <a href="#doctors">의료진안내</a>
-      <div class="nav-group"><a href="#care">진료과목</a><div class="dropdown"><a href="../index.html@link=retino.html">망막질환</a><a href="../index.html@link=aah9jkzv.html">백내장수술</a><a href="../index.html@link=6wzwcieu.html">안구건조증 / IPL</a><a href="../index.html@link=childeye.html">어린이근시억제치료</a></div></div>
+      <div class="nav-group"><a href="#care">진료과목</a><div class="dropdown"><a href="disease-preview/retina.html">망막질환</a><a href="disease-preview/">황반변성</a><a href="disease-preview/diabetic.html">당뇨망막병증</a><a href="disease-preview/retinal.html">망막변성·열공·박리</a><a href="disease-preview/cataract.html">백내장수술</a><a href="../index.html@link=6wzwcieu.html">안구건조증 / IPL</a><a href="../index.html@link=childeye.html">어린이근시억제치료</a></div></div>
       <a href="#space">둘러보기</a><a href="#visit">오시는길</a><a href="../index.html@link=etc2y2x4.html">비급여항목</a>
     </nav>
   </header>
   <main id="main">
-    <section class="hero" id="home" aria-labelledby="hero-title" aria-roledescription="슬라이드 쇼">
-      <div class="hero-slide is-active"><img src="assets/surgery.png" alt="청담한빛안과의 실제 수술 모습" fetchpriority="high"></div>
-      <div class="hero-slide" hidden><img src="assets/examination.jpg" alt="청담한빛안과 검사실"></div>
-      <div class="hero-slide" hidden><img src="assets/entrance.jpg" alt="청담한빛안과 입구"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-copy wrap">
-        <p class="eyebrow">CHEONGDAM HANVIT EYE CLINIC</p>
-        <h1 id="hero-title">눈을 향한 정교함,<br><span class="hero-accent">사람을 향한 세심함.</span></h1>
-        <p class="hero-description">실명질환을 진료하는 망막전문의의<br>정확하고 세심한 진료</p>
-        <a class="button gold" href="#doctors">의료진 만나보기</a>
-      </div>
-      <div class="hero-bottom wrap"><span class="hero-note">소중한 눈 건강, 청담한빛안과와 함께</span><div class="slide-controls"><button type="button" data-hero="previous" aria-label="이전 메인 사진">이전</button><span id="hero-count" aria-live="polite">1 / 3</span><button type="button" data-hero="next" aria-label="다음 메인 사진">다음</button></div><a class="scroll-label" href="#doctors">의료진 소개로 이동</a></div>
-    </section>
+    <section class="hero clinic-intro" id="home" aria-labelledby="hero-title">
+<div class="intro-background"><img src="assets/hero-background.png" alt="" fetchpriority="high"></div>
+<div class="hero-copy intro-copy"><h1 id="hero-title">"실명질환을 진료하는<br><em>망막전문의</em>의 정확하고<br>세심한 진료"</h1>
+<ul class="intro-features">
+            <li class="intro-feature"><span class="intro-feature-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M2 20s7-11 18-11 18 11 18 11-7 11-18 11S2 20 2 20Z"/><circle cx="20" cy="20" r="7"/><circle cx="20" cy="20" r="2"/></svg></span><div><h2>23년의 숙련도</h2><p>망막·백내장 수술 10,000례 이상의 <br>망막전문의가 직접 진료합니다.</p></div></li>
+            <li class="intro-feature"><span class="intro-feature-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m19 3 6 3-10 18-6-3L19 3Zm-6 21-2 4m6-3 6 3M8 32h23v4H8zM24 12c12 8 8 20-3 20M14 28c-4 0-7-3-7-7m14-13 5 3"/></svg></span><div><h2>첨단 솔루션</h2><p>대학병원급 프리미엄 장비로 오차 없는 <br>정밀 진단과 치료를 약속합니다.</p></div></li>
+            <li class="intro-feature"><span class="intro-feature-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 34 6 21C-4 11 9 0 20 12 31 0 44 11 34 21l-6 6M13 20l6 6 11-12m-2 15 3 3 5-6"/></svg></span><div><h2>진심 어린 진료</h2><p>전 직원이 따뜻한 미소로 환자분의 <br>눈 건강을 세심하게 살핍니다.</p></div></li>
+          </ul>
+<a class="intro-scroll" href="#doctors">의료진 소개로 이어보기 <span aria-hidden="true">↓</span></a></div></section>
 
     <section class="doctors section" id="doctors" aria-labelledby="doctors-title">
       <div class="wrap">
@@ -60,8 +57,8 @@
     <section class="care section" id="care" aria-labelledby="care-title">
       <div class="wrap"><div class="section-heading light"><p class="eyebrow">SPECIALIZED EYE CARE</p><h2 id="care-title">당신의 눈에 필요한 진료.</h2><p>망막부터 백내장, 안구건조증과 어린이 눈 건강까지.</p></div>
         <div class="care-grid">
-          <article class="care-card dark" style="--care-photo:url('assets/surgery.png')"><p class="eyebrow">RETINA</p><h3>망막질환</h3><span class="fine-rule"></span><p>황반변성, 당뇨망막병증, 망막변성·열공·박리 등<br class="desktop-only"> 주요 망막질환을 정밀하게 검사하고 진료합니다.</p><a class="button gold" href="../index.html@link=retino.html">망막질환 알아보기</a></article>
-          <article class="care-card pale" style="--care-photo:url('assets/microscope.jpg')"><p class="eyebrow">CATARACT</p><h3>백내장수술</h3><span class="fine-rule"></span><p>수술 전 망막과 황반의 상태를 살피고,<br class="desktop-only"> 눈 상태를 고려한 수술 계획을 세웁니다.</p><a class="button brown" href="../index.html@link=aah9jkzv.html">백내장수술 알아보기</a></article>
+          <article class="care-card dark" style="--care-photo:url('assets/surgery.png')"><p class="eyebrow">RETINA</p><h3>망막질환</h3><span class="fine-rule"></span><p>황반변성, 당뇨망막병증, 망막변성·열공·박리 등<br class="desktop-only"> 주요 망막질환을 정밀하게 검사하고 진료합니다.</p><a class="button gold" href="disease-preview/retina.html">망막질환 알아보기</a><a class="button brown" href="disease-preview/" style="margin-top:12px">황반변성 자세히 보기</a></article>
+          <article class="care-card pale" style="--care-photo:url('assets/microscope.jpg')"><p class="eyebrow">CATARACT</p><h3>백내장수술</h3><span class="fine-rule"></span><p>수술 전 망막과 황반의 상태를 살피고,<br class="desktop-only"> 눈 상태를 고려한 수술 계획을 세웁니다.</p><a class="button brown" href="disease-preview/cataract.html">백내장수술 알아보기</a></article>
           <article class="care-card pale" style="--care-photo:url('assets/ipl-treatment.png')"><p class="eyebrow">DRY EYE</p><h3>안구건조증 / IPL</h3><span class="fine-rule"></span><p>불편한 눈의 원인을 확인하고<br class="desktop-only"> 안구건조증과 IPL 치료를 안내합니다.</p><a class="button brown" href="../index.html@link=6wzwcieu.html">안구건조증 알아보기</a></article>
           <article class="care-card solid"><p class="eyebrow">CHILDREN'S EYE CARE</p><h3>어린이근시억제치료</h3><span class="fine-rule"></span><p>성장기 어린이의 눈 건강과<br class="desktop-only"> 근시억제치료에 대해 상담합니다.</p><a class="button gold" href="../index.html@link=childeye.html">어린이 진료 알아보기</a></article>
         </div>
@@ -81,7 +78,7 @@
   </main>
   <footer class="site-footer"><div class="wrap footer-grid"><div><p class="footer-brand">청담한빛안과</p><a class="footer-phone" href="tel:02-512-2955">02.512.2955</a><p>서울특별시 강남구 청담동 43-9<br>농협하나로마트 건물 2층</p></div><div><h2>진료시간</h2><dl class="hours"><div><dt>월 · 화 · 목 · 금</dt><dd>09:30 – 18:30</dd></div><div><dt>수 · 토</dt><dd>09:30 – 13:00</dd></div><div><dt>점심시간</dt><dd>13:00 – 14:00</dd></div><div><dt>일요일 · 공휴일</dt><dd>휴진</dd></div></dl><p class="footer-note">수·토요일은 점심시간 없이 진료합니다.</p></div><div><h2>바로가기</h2><nav class="footer-links" aria-label="하단 메뉴"><a href="#doctors">의료진안내</a><a href="#care">진료과목</a><a href="#space">둘러보기</a><a href="#visit">오시는길</a><a href="../index.html@link=etc2y2x4.html">비급여항목</a></nav></div></div><div class="wrap footer-bottom"><p>© 청담한빛안과의원. All rights reserved.</p><span>독립 테스트 페이지 · 실제 예약 접수 기능 없음</span></div></footer>
   <a class="back-top" href="#home" aria-label="맨 위로 이동">TOP</a>
-  <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="menu-title"><div class="menu-heading"><strong id="menu-title">청담한빛안과</strong><button type="button" data-close-menu aria-label="전체 메뉴 닫기">닫기</button></div><nav aria-label="모바일 메뉴"><a href="#home">홈</a><a href="#doctors">의료진안내</a><details><summary>진료과목</summary><a href="#care">전체 진료과목</a><a href="../index.html@link=retino.html">망막질환</a><a href="../index.html@link=aah9jkzv.html">백내장수술</a><a href="../index.html@link=6wzwcieu.html">안구건조증 / IPL</a><a href="../index.html@link=childeye.html">어린이근시억제치료</a></details><a href="#space">둘러보기</a><a href="#visit">오시는길</a><a href="../index.html@link=etc2y2x4.html">비급여항목</a></nav><a class="button brown" href="tel:02-512-2955">전화상담 02-512-2955</a></dialog>
+  <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="menu-title"><div class="menu-heading"><strong id="menu-title">청담한빛안과</strong><button type="button" data-close-menu aria-label="전체 메뉴 닫기">닫기</button></div><nav aria-label="모바일 메뉴"><a href="#home">홈</a><a href="#doctors">의료진안내</a><details><summary>진료과목</summary><a href="#care">전체 진료과목</a><a href="disease-preview/retina.html">망막질환</a><a href="disease-preview/">황반변성</a><a href="disease-preview/diabetic.html">당뇨망막병증</a><a href="disease-preview/retinal.html">망막변성·열공·박리</a><a href="disease-preview/cataract.html">백내장수술</a><a href="../index.html@link=6wzwcieu.html">안구건조증 / IPL</a><a href="../index.html@link=childeye.html">어린이근시억제치료</a></details><a href="#space">둘러보기</a><a href="#visit">오시는길</a><a href="../index.html@link=etc2y2x4.html">비급여항목</a></nav><a class="button brown" href="tel:02-512-2955">전화상담 02-512-2955</a></dialog>
   <dialog class="hours-dialog" id="hours-dialog" aria-labelledby="hours-title"><h2 id="hours-title">진료시간 안내</h2><p>월 · 화 · 목 · 금 09:30 – 18:30</p><p>수 · 토 09:30 – 13:00</p><p>점심시간 13:00 – 14:00</p><p>일요일 · 공휴일 휴진</p><p class="muted">수·토요일은 점심시간 없이 진료합니다.<br>접수는 진료 종료 30분 전 마감됩니다.</p><form method="dialog"><button class="button brown">확인</button></form></dialog>
 </body>
 </html>
