@@ -1,6 +1,8 @@
 # 청담한빛안과 독립 테스트 홈페이지
 
-기존 홈페이지 파일을 수정하지 않고 `test-site/`에 새로 만든 정적 HTML 테스트 버전입니다. 기존 CSS·JavaScript를 불러오지 않으며, 사진도 이 폴더 안에 복사해 사용합니다. 현재 사이트와 비교할 수 있고, 빌드나 패키지 설치가 필요하지 않습니다. 커밋·푸시·외부 배포는 하지 않았습니다.
+기존 홈페이지 파일을 수정하지 않고 `test-site/`에 새로 만든 정적 HTML 테스트 버전입니다. 기존 CSS·JavaScript를 불러오지 않으며, 사진도 이 폴더 안에 복사해 사용합니다. 현재 사이트와 비교할 수 있고, 빌드나 패키지 설치가 필요하지 않습니다.
+
+공개 테스트 주소: <https://cheongdamhanviteye.co.kr/test-site/>. 질환별 상세 시안은 <https://cheongdamhanviteye.co.kr/test-site/disease-preview/>에서 볼 수 있습니다. GitHub Pages 배포 후 실제 URL 응답을 확인하세요.
 
 ## 열기
 

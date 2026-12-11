@@ -1,0 +1,14 @@
+{
+  "checked": "2026-12-11",
+  "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH).",
+  "license": "Public domain as stated on each source file page",
+  "files": {
+    "normal": "https://commons.wikimedia.org/wiki/File:Eye_disease_simulation,_normal_vision.jpg",
+    "amd": "https://commons.wikimedia.org/wiki/File:A_scene_as_it_might_be_viewed_by_a_person_with_age-related_macular_degeneration_EDS05.JPG",
+    "fundus": "https://commons.wikimedia.org/wiki/File:Intermediate_age_related_macular_degeneration.jpg",
+    "amsler": "https://commons.wikimedia.org/wiki/File:Amsler_grid_-_age-related_macular_degeneration_EC04.JPG",
+    "diabeticPdrFundus": "https://commons.wikimedia.org/wiki/File:Fundus_Proliferative_retinopathy_EDA01.JPG",
+    "diabeticEdemaFundus": "https://commons.wikimedia.org/wiki/File:Diabetic_macular_edema-NEI.jpg"
+  },
+  "note": "Reference images, not clinic patient records. Public domain status is identified on each NIH/NEI Commons file page; local copies are unedited. The diabetic macular edema file is a fundus photograph, not an OCT scan."
+}
